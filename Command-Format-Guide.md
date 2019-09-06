@@ -1,4 +1,3 @@
-# Command Format Guide
 This page aims to explain how the config commands are written.
 
 ### Basic Commands
